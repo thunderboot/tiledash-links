@@ -144,13 +144,14 @@
 </main>
 
 <footer id="footer" hidden>
-  <a id="privacy" href="#">Privacy policy</a><span id="footer-sep"> · </span><a id="contact" href="#">Contact</a>
+  <a id="privacy" href="#">Privacy policy</a><span id="terms-sep"> · </span><a id="terms" href="#">Terms of service</a><span id="footer-sep"> · </span><a id="contact" href="#">Contact</a>
 </footer>
 
 <script>
   // Fill in once they exist. An empty value hides its badge or footer link.
   var APP_STORE_URL = "";   // TileDash isn't on the App Store yet.
   var PRIVACY_URL = "/privacy/";
+  var TERMS_URL = "/terms/";
   var SUPPORT_EMAIL = "support@thunderboot.com";
 
   var TEXT = {
@@ -166,6 +167,7 @@
       googlePlayAlt: "Get it on Google Play",
       appStoreAlt: "Download on the App Store",
       privacy: "Privacy policy",
+      terms: "Terms of service",
       contact: "Contact"
     },
     sv: {
@@ -180,6 +182,7 @@
       googlePlayAlt: "Ladda ned på Google Play",
       appStoreAlt: "Hämta i App Store",
       privacy: "Integritetspolicy",
+      terms: "Användarvillkor",
       contact: "Kontakt"
     }
   };
@@ -252,9 +255,12 @@
 
   // Footer.
   if (PRIVACY_URL) { $("privacy").href = PRIVACY_URL; $("privacy").textContent = t.privacy; } else { $("privacy").hidden = true; }
+  if (TERMS_URL) { $("terms").href = TERMS_URL; $("terms").textContent = t.terms; } else { $("terms").hidden = true; }
   if (SUPPORT_EMAIL) { $("contact").href = "mailto:" + SUPPORT_EMAIL; $("contact").textContent = t.contact; } else { $("contact").hidden = true; }
-  $("footer-sep").hidden = !(PRIVACY_URL && SUPPORT_EMAIL);
-  $("footer").hidden = !(PRIVACY_URL || SUPPORT_EMAIL);
+  // A separator shows only between two links that are shown.
+  $("terms-sep").hidden = !(PRIVACY_URL && TERMS_URL);
+  $("footer-sep").hidden = !((PRIVACY_URL || TERMS_URL) && SUPPORT_EMAIL);
+  $("footer").hidden = !(PRIVACY_URL || TERMS_URL || SUPPORT_EMAIL);
 </script>
 </body>
 </html>
