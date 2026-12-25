@@ -95,7 +95,7 @@
     <p>To show ads, Google collects your device's advertising ID, IP address and information about your device and the ads you see. Google uses this data as an independent controller, under <a href="https://policies.google.com/technologies/partner-sites">its own privacy policy</a>.</p>
     <ul>
       <li>In the EU/EEA, the UK and Switzerland, the game asks for your consent to personalised ads before your first ad. If you don't consent, you still get ads, but they aren't personalised.</li>
-      <li>On iPhone, the game also asks whether it may track you, as Apple requires. If you say no, the advertising ID isn't used.</li>
+      <li>On iPhone, the game may also ask whether it may track you, as Apple requires. If it doesn't ask, or you say no, the advertising ID isn't used.</li>
       <li>In US states with privacy laws, you can opt out of the sale or sharing of your data.</li>
       <li>Change your choice in the game's <b>Settings</b> under <b>Privacy choices</b>, shown where a choice applies. You can also reset or turn off your advertising ID in your phone's settings.</li>
     </ul>
@@ -114,7 +114,7 @@
       <li><b>Push notifications and personalised ads:</b> your consent. You can withdraw it at any time in the game's settings or in your phone's settings. That doesn't affect what was done before.</li>
       <li><b>Keeping the game fair and safe,</b> by checking scores and names: our legitimate interest in stopping cheating and offensive names (GDPR Art. 6(1)(f)).</li>
       <li><b>Ads that aren't personalised:</b> our legitimate interest, since they pay for the free game (GDPR Art. 6(1)(f)).</li>
-      <li><b>What Unity's purchase service receives when the game signs you in:</b> our legitimate interest in selling the Ad-free subscription through a ready-made service, which sends this by itself (GDPR Art. 6(1)(f)).</li>
+      <li><b>What Unity's purchase service receives:</b> our legitimate interest in selling the Ad-free subscription through a ready-made service, which sends this by itself (GDPR Art. 6(1)(f)).</li>
     </ul>
 
     <h2>Moderation</h2>
@@ -123,10 +123,16 @@
     <h2>Who processes it for us</h2>
     <ul>
       <li><b>Unity Gaming Services</b> (Unity Technologies): sign-in, player data, friends, leaderboards and the game's server.</li>
-      <li><b>Unity In-App Purchasing</b> (Unity Technologies): the purchase of the Ad-free subscription, and statistics about purchases. Each time the game signs you in, which it does when it starts, the service receives your player ID, IDs for this installation of the game and details about your device, such as its model, system version and language. This happens even if you never buy anything. When you buy, it also receives the purchase details. Unity can tell which country you are in from your IP address.</li>
+      <li><b>Unity In-App Purchasing</b> (Unity Technologies): the purchase of the Ad-free subscription, and statistics about purchases. It receives data about every player, also those who never buy anything:
+        <ul>
+          <li>When the game starts: an ID for this installation of the game, whether the phone is an Android or an iPhone, and version numbers.</li>
+          <li>Each time the game signs you in, which it does when it starts: your player ID, the installation ID (on iPhone also Apple's vendor ID) and details about your device, such as its model, system version and language.</li>
+          <li>When you buy, or start to buy: the same, and the purchase details, such as the product, the price and the transaction ID.</li>
+        </ul>
+        Unity may work out which country you are in from your IP address.</li>
       <li><b>Google Firebase</b>: delivering push notifications.</li>
     </ul>
-    <p>They process the data on our behalf and only for these purposes, except that Unity is itself responsible for your Unity Player Account, if you link one, and for the purchase details it uses for its own accounting, legal obligations and fraud prevention. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a> applies to that.</p>
+    <p>They process the data on our behalf and only for these purposes, except that Unity is itself responsible for your Unity Player Account, if you link one, and for the purchase details it uses for its own accounting, legal obligations and fraud prevention. <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a> applies to that, and requests about it go to Unity.</p>
     <p>Some processing takes place outside the EU/EEA, for example in the USA. For Unity, the EU standard contractual clauses apply, through <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">Unity's data processing terms</a>. Google is certified under the <a href="https://policies.google.com/privacy/frameworks">EU-US Data Privacy Framework</a>, which the European Commission has decided gives adequate protection. Where that doesn't apply, <a href="https://firebase.google.com/terms/data-processing-terms">Firebase's data processing terms</a> include the standard contractual clauses.</p>
     <p>When you buy the Ad-free subscription, Apple or Google handles the payment under its own terms, and we send the purchase to that store to check it.</p>
 
@@ -135,8 +141,10 @@
       <li>Your data is kept until you delete your account.</li>
       <li><b>Accounts with no sign-in for 12 months are deleted.</b> If notifications are on, you get a warning about 30 days before.</li>
       <li>If you sign in to another account on the same phone, the account you were using without signing in is deleted.</li>
-      <li>Your push registration is deleted from your account when you sign out on that phone or when it stops working. Google deletes its own copy of the registration ID once the app hasn't been used for 270 days, and that can take up to 180 days more.</li>
-      <li>Your Ad-free subscription record is kept on your account, also after the subscription ends, until another account takes over the subscription or your account is deleted. Unity keeps what its purchase service receives for as long as the service needs it.</li>
+      <li>Your push registration is deleted from your account when you sign out on that phone, when it stops working, or when you next open or return to the game after turning notifications off.</li>
+      <li>When you delete your account in the game, or sign out while our server can't be reached, the game asks Google to delete the registration ID. Google then removes it and the data tied to it within 180 days. On iPhone, Firebase may then create a new ID for the game, which isn't linked to your deleted account or to the old ID. In all other cases, for example when you only turn notifications off, Google deletes the ID after 270 days of inactivity, and that can take up to 180 days more.</li>
+      <li>Your Ad-free subscription record is kept on your account, also after the subscription ends, until another account takes over the subscription or your account is deleted.</li>
+      <li>Unity keeps purchase details for as long as it needs them to run its purchase service, and that service's logs for 30 days. It gives no fixed time for the rest of what the service receives.</li>
       <li>Server diagnostic logs are kept for 7 days. Usage statistics kept longer are counts with no player identifiers.</li>
       <li>An email asking us to delete an account is deleted once we have handled it. The request itself is kept on the account until it is deleted, or for 90 days after it was cancelled by playing. We keep a log line of each request (the date, the account or "not identified", which reply we sent, and the sender's email address) for 12 months, to show that we handle requests. That is our legitimate interest (GDPR Art. 6(1)(f)).</li>
       <li>An account you never link is lost if you reinstall the game or change phones.</li>
@@ -147,10 +155,12 @@
     <p>We can't tell who sent an email, so an email request names the account by its player name and, if you have it, its friend code, and is handled in a way that can't harm someone else's account. If the details don't match exactly one account, we reply that we couldn't identify it. An account played in the last 30 days is in use and isn't deleted by email. Any other account is deleted 14 days later; its owner gets a notification if they allow them, and opening the game before then cancels the deletion. An account takes one request at a time, and none for 90 days after one was cancelled by playing. We schedule at most 10 such deletions a day.</p>
     <p>If you linked a Unity account, you can delete that at <a href="https://player-account.unity.com/delete-account">player-account.unity.com/delete-account</a>. That doesn't delete your TileDash data, so delete the game data first.</p>
     <p>Deletion removes your profile, statistics, friends, requests, challenges, block list, match results shown to others, push registrations, Ad-free subscription record, scores on the current leaderboards and your sign-in identity. Your scores on earlier daily and weekly leaderboards are kept until those periods age out. "How long we keep it" says what is kept longer, by us, Google and Unity. The rest is deleted without undue delay, and at the latest within one month.</p>
+    <p>A deletion doesn't reach Unity's purchase service by itself. If you asked for it by email, we ask Unity to delete what it holds for us. Otherwise, see "Your rights" before you delete your account.</p>
     <p>Deleting your account doesn't cancel the Ad-free subscription. Cancel it in your App Store or Google Play subscription settings.</p>
 
     <h2>Your rights</h2>
-    <p><b>Right to object:</b> where we rely on our legitimate interest, you can object at any time, for reasons that relate to your situation.</p>
+    <p><b>Right to object:</b> where we rely on our legitimate interest, you can object at any time, for reasons that relate to your situation. Email <a href="mailto:privacy@thunderboot.com">privacy@thunderboot.com</a>. We look at your reasons and reply within one month.</p>
+    <p><b>Unity's purchase service:</b> the game has no setting that turns off what it receives. If you object to it, or want the data deleted, email us your player name and friend code, and we ask Unity to delete what it holds for us. Do this before you delete your account, because afterwards we can't find your player ID. The data is sent again the next time the game starts, so to stop it you need to uninstall the game.</p>
     <p>You can also ask for a copy of your data, have it corrected or deleted, restrict its use, or move it elsewhere. Email <a href="mailto:privacy@thunderboot.com">privacy@thunderboot.com</a>. If you think we handle your data wrongly, you can complain to a data protection authority.</p>
 
     <h2>Children</h2>
@@ -186,7 +196,7 @@
     <p>För att visa reklam samlar Google in enhetens annons-ID, IP-adress och uppgifter om enheten och reklamen du ser. Google använder den datan som självständigt personuppgiftsansvarig, enligt <a href="https://policies.google.com/technologies/partner-sites?hl=sv">sin egen integritetspolicy</a>.</p>
     <ul>
       <li>I EU/EES, Storbritannien och Schweiz ber spelet om ditt samtycke till anpassad reklam innan din första reklam. Om du inte samtycker får du fortfarande reklam, men den är inte anpassad.</li>
-      <li>På iPhone frågar spelet också om det får spåra dig, som Apple kräver. Om du säger nej används inte annons-ID:t.</li>
+      <li>På iPhone kan spelet också fråga om det får spåra dig, som Apple kräver. Om det inte frågar, eller om du säger nej, används inte annons-ID:t.</li>
       <li>I amerikanska delstater med integritetslagar kan du välja bort att din data säljs eller delas.</li>
       <li>Ändra ditt val i spelets <b>Inställningar</b> under <b>Integritetsval</b>, som visas där ett val gäller. Du kan också återställa eller stänga av annons-ID:t i telefonens inställningar.</li>
     </ul>
@@ -205,7 +215,7 @@
       <li><b>Pushnotiser och anpassad reklam:</b> ditt samtycke. Du kan ta tillbaka det när som helst i spelets inställningar eller i telefonens inställningar. Det påverkar inte det som redan har gjorts.</li>
       <li><b>Att hålla spelet rättvist och tryggt</b> genom att kontrollera poäng och namn: vårt berättigade intresse av att stoppa fusk och stötande namn (artikel 6.1 f i dataskyddsförordningen).</li>
       <li><b>Reklam som inte är anpassad:</b> vårt berättigade intresse, eftersom den betalar för det kostnadsfria spelet (artikel 6.1 f i dataskyddsförordningen).</li>
-      <li><b>Det Unitys köptjänst får när spelet loggar in dig:</b> vårt berättigade intresse av att sälja den reklamfria prenumerationen genom en färdig tjänst, som skickar detta av sig själv (artikel 6.1 f i dataskyddsförordningen).</li>
+      <li><b>Det Unitys köptjänst får:</b> vårt berättigade intresse av att sälja den reklamfria prenumerationen genom en färdig tjänst, som skickar detta av sig själv (artikel 6.1 f i dataskyddsförordningen).</li>
     </ul>
 
     <h2>Moderering</h2>
@@ -214,10 +224,16 @@
     <h2>Vem som behandlar den åt oss</h2>
     <ul>
       <li><b>Unity Gaming Services</b> (Unity Technologies): inloggning, spelardata, vänner, topplistor och spelets server.</li>
-      <li><b>Unity In-App Purchasing</b> (Unity Technologies): köpet av den reklamfria prenumerationen, och statistik om köp. Varje gång spelet loggar in dig, vilket det gör när det startar, får tjänsten ditt spelar-ID, ID:n för den här installationen av spelet och uppgifter om enheten, till exempel modell, systemversion och språk. Det sker även om du aldrig köper något. När du köper får den också köpuppgifterna. Unity kan se vilket land du är i utifrån din IP-adress.</li>
+      <li><b>Unity In-App Purchasing</b> (Unity Technologies): köpet av den reklamfria prenumerationen, och statistik om köp. Tjänsten får data om alla spelare, även de som aldrig köper något:
+        <ul>
+          <li>När spelet startar: ett ID för den här installationen av spelet, om telefonen är en Android eller en iPhone, och versionsnummer.</li>
+          <li>Varje gång spelet loggar in dig, vilket det gör när det startar: ditt spelar-ID, installationens ID (på iPhone också Apples vendor-ID) och uppgifter om enheten, till exempel modell, systemversion och språk.</li>
+          <li>När du köper, eller börjar köpa: samma uppgifter, och köpuppgifterna, till exempel produkten, priset och transaktions-ID:t.</li>
+        </ul>
+        Unity kan ta reda på vilket land du är i utifrån din IP-adress.</li>
       <li><b>Google Firebase</b>: att leverera pushnotiser.</li>
     </ul>
-    <p>De behandlar datan för vår räkning och bara för de här ändamålen, förutom att Unity självt ansvarar för ditt Unity Player Account, om du kopplar ett, och för de köpuppgifter Unity använder för sin egen bokföring, sina rättsliga skyldigheter och för att förebygga bedrägerier. För det gäller <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unitys integritetspolicy</a>.</p>
+    <p>De behandlar datan för vår räkning och bara för de här ändamålen, förutom att Unity självt ansvarar för ditt Unity Player Account, om du kopplar ett, och för de köpuppgifter Unity använder för sin egen bokföring, sina rättsliga skyldigheter och för att förebygga bedrägerier. För det gäller <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unitys integritetspolicy</a>, och sådana önskemål skickar du till Unity.</p>
     <p>En del behandling sker utanför EU/EES, till exempel i USA. För Unity gäller EU:s standardavtalsklausuler, genom <a href="https://unity.com/legal/unity-data-processing-addendum-dpa">Unitys villkor för databehandling</a>. Google är certifierat enligt <a href="https://policies.google.com/privacy/frameworks">EU-US Data Privacy Framework</a>, som EU-kommissionen har beslutat ger tillräckligt skydd. Där det inte gäller ingår standardavtalsklausulerna i <a href="https://firebase.google.com/terms/data-processing-terms">Firebases villkor för databehandling</a>.</p>
     <p>När du köper den reklamfria prenumerationen sköter Apple eller Google betalningen enligt sina egna villkor, och vi skickar köpet till butiken för att kontrollera det.</p>
 
@@ -226,8 +242,10 @@
       <li>Din data sparas tills du raderar ditt konto.</li>
       <li><b>Konton utan inloggning på 12 månader raderas.</b> Om notiserna är på får du en varning ungefär 30 dagar innan.</li>
       <li>Om du loggar in på ett annat konto i samma telefon raderas kontot du använde utan inloggning.</li>
-      <li>Din pushregistrering raderas från ditt konto när du loggar ut i den telefonen eller när den slutar fungera. Google raderar sin egen kopia av registrerings-ID:t när appen inte har använts på 270 dagar, och det kan ta upp till 180 dagar till.</li>
-      <li>Uppgifterna om din reklamfria prenumeration sparas på ditt konto, även efter att prenumerationen har upphört, tills ett annat konto tar över prenumerationen eller ditt konto raderas. Unity sparar det som köptjänsten får så länge tjänsten behöver det.</li>
+      <li>Din pushregistrering raderas från ditt konto när du loggar ut i den telefonen, när den slutar fungera, eller nästa gång du öppnar eller går tillbaka till spelet efter att ha stängt av notiserna.</li>
+      <li>När du raderar ditt konto i spelet, eller loggar ut när vår server inte kan nås, ber spelet Google att radera registrerings-ID:t. Google tar då bort det och datan som hör till det inom 180 dagar. På iPhone kan Firebase sedan skapa ett nytt ID för spelet, som inte är kopplat till ditt raderade konto eller till det gamla ID:t. I alla andra fall, till exempel när du bara stänger av notiserna, raderar Google ID:t efter 270 dagar utan aktivitet, och det kan ta upp till 180 dagar till.</li>
+      <li>Uppgifterna om din reklamfria prenumeration sparas på ditt konto, även efter att prenumerationen har upphört, tills ett annat konto tar över prenumerationen eller ditt konto raderas.</li>
+      <li>Unity sparar köpuppgifterna så länge de behövs för att driva köptjänsten, och tjänstens loggar i 30 dagar. För det övriga som tjänsten får anger Unity ingen bestämd tid.</li>
       <li>Serverns diagnostikloggar sparas i 7 dagar. Användningsstatistik som sparas längre är bara antal utan spelaridentiteter.</li>
       <li>Ett mejl där någon ber oss radera ett konto raderas när vi har hanterat det. Själva begäran sparas på kontot tills det raderas, eller i 90 dagar efter att den avbröts för att kontot spelades. Vi sparar en loggrad om varje begäran (datum, kontot eller "inte identifierat", vilket svar vi skickade och avsändarens mejladress) i 12 månader, för att kunna visa att vi hanterar begäranden. Det är vårt berättigade intresse (artikel 6.1 f i dataskyddsförordningen).</li>
       <li>Ett konto som du aldrig kopplar försvinner om du installerar om spelet eller byter telefon.</li>
@@ -238,10 +256,12 @@
     <p>Vi kan inte veta vem som har skickat ett mejl, så en begäran via mejl anger kontot med spelarnamnet och, om du har den, vänkoden, och hanteras på ett sätt som inte kan skada någon annans konto. Om uppgifterna inte stämmer med exakt ett konto svarar vi att vi inte kunde hitta det. Ett konto som har spelats de senaste 30 dagarna används och raderas inte via mejl. Andra konton raderas 14 dagar senare; ägaren får en notis om notiserna är på, och om spelet öppnas innan dess avbryts raderingen. Ett konto kan ha en begäran åt gången, och ingen ny på 90 dagar efter att en avbröts för att kontot spelades. Vi schemalägger högst 10 sådana raderingar per dag.</p>
     <p>Om du har kopplat ett Unity-konto kan du radera det på <a href="https://player-account.unity.com/delete-account">player-account.unity.com/delete-account</a>. Det raderar inte din TileDash-data, så radera speldatan först.</p>
     <p>Raderingen tar bort din profil, statistik, vänner, förfrågningar, utmaningar, blockeringslista, matchresultat som visas för andra, pushregistreringar, uppgifterna om den reklamfria prenumerationen, poäng på de aktuella topplistorna och din inloggningsidentitet. Dina poäng på tidigare dags- och veckotopplistor sparas tills de perioderna rensas ut. Under "Hur länge vi sparar den" står vad som sparas längre, av oss, Google och Unity. Resten raderas utan onödigt dröjsmål och senast inom en månad.</p>
+    <p>En radering når inte Unitys köptjänst av sig själv. Om du bad om den via mejl ber vi Unity radera det som Unity har för vår räkning. Annars, läs "Dina rättigheter" innan du raderar ditt konto.</p>
     <p>Att radera ditt konto säger inte upp den reklamfria prenumerationen. Säg upp den i prenumerationsinställningarna i App Store eller Google Play.</p>
 
     <h2>Dina rättigheter</h2>
-    <p><b>Rätt att invända:</b> när vi stöder oss på vårt berättigade intresse kan du när som helst invända, av skäl som rör din situation.</p>
+    <p><b>Rätt att invända:</b> när vi stöder oss på vårt berättigade intresse kan du när som helst invända, av skäl som rör din situation. Mejla <a href="mailto:privacy@thunderboot.com">privacy@thunderboot.com</a>. Vi går igenom dina skäl och svarar inom en månad.</p>
+    <p><b>Unitys köptjänst:</b> spelet har ingen inställning som stänger av det tjänsten får. Om du invänder mot det, eller vill ha uppgifterna raderade, mejla oss ditt spelarnamn och din vänkod, så ber vi Unity radera det som Unity har för vår räkning. Gör det innan du raderar ditt konto, för efteråt kan vi inte hitta ditt spelar-ID. Uppgifterna skickas igen nästa gång spelet startar, så för att stoppa det behöver du avinstallera spelet.</p>
     <p>Du kan också begära en kopia av din data, få den rättad eller raderad, begränsa hur den används eller flytta den. Mejla <a href="mailto:privacy@thunderboot.com">privacy@thunderboot.com</a>. Om du tycker att vi hanterar din data fel kan du klaga hos en dataskyddsmyndighet.</p>
 
     <h2>Barn</h2>
